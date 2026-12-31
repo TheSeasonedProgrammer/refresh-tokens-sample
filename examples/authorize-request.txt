@@ -1,0 +1,9 @@
+GET /authorize?response_type=code
+  &client_id=orders-app
+  &redirect_uri=https%3A%2F%2Fapp.example.com%2Fcallback
+  &scope=openid%20orders%3Aread%20offline_access
+  &prompt=consent
+  &state=6vXgk1bQ
+  &code_challenge=E9Melhoa2OwvFrEMTJguCHaoeK1t8URWbuGJSstw-cM
+  &code_challenge_method=S256 HTTP/1.1
+Host: login.example.com

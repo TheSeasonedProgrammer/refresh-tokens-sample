@@ -1,0 +1,15 @@
+{
+  "name": "refresh-tokens-sample",
+  "version": "1.0.0",
+  "description": "The tested code from How to Use Refresh Tokens and What's Inside Your Tokens: a refresh token client with no packages, and one sign-in followed from the code exchange to signing out",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node demo/tokens-explained.mjs",
+    "test": "node --no-warnings tests/check.mjs && node demo/tokens-explained.mjs"
+  }
+}
